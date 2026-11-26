@@ -1,0 +1,6 @@
+{
+  "name": "UniSync",
+  "description": "UniSync academic companion with visual study roadmap, SIS GPA calculator, Pomodoro timer, Microsoft Entra ID login, and book-only AI study assistant across 20 languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
